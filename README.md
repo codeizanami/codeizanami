@@ -32,7 +32,7 @@ servidores de juegos e infraestructura propia).
 | **[Vigil](https://vigil.codeizanami.es)** | 🤖 Discord | Moderación y utilidad, con panel web |
 | **[Protector](https://dashprotector.codeizanami.es)** | 🤖 Discord | Seguridad: antinuke, antiraid y logs |
 | **[Honeypot](https://honeypot.codeizanami.es)** | 🤖 Discord | Bot trampa anti-spam |
-| **[codeOS](https://codeos.codeizanami.es)** | 🪟 Windows | Windows 10 Pro optimizado, sin bloatware |
+| **[codeOS](https://codeos.codeizanami.es)** | 🪟 Windows | Windows 10/11 Pro optimizado, sin bloatware |
 | **[codeUtils](https://github.com/codeizanami/codeUtils)** | 🪟 Windows | Optimizador de rendimiento para juegos |
 | **Servidores de juegos** | 🎮 Juegos | Servidores con plugins configurados a medida |
 
